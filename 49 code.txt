@@ -1,0 +1,1221 @@
+\documentclass[10pt]{report}
+
+\usepackage{blindtext}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{sectsty}
+\usepackage{float}
+\usepackage{array}
+\usepackage[backend=biber,bibencoding=latin1]{biblatex}
+\chapterfont{\centering}
+\usepackage{enumitem}
+\usepackage{enumerate}
+\usepackage{listings}
+\usepackage{color}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{afterpage}
+\usepackage{multirow}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage[headheight=0pt,headsep=0pt]{geometry}
+
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+
+\makeatletter
+\def\@makechapterhead#1{%
+  {{\parindent \z@ \centering\normalfont
+    \ifnum \c@secnumdepth >\m@ne
+        \huge\bfseries \@chapapp\space \thechapter
+        \par\nobreak
+        \vskip 20\p@
+    \fi
+    \interlinepenalty\@M
+    \Huge \bfseries #1\par\nobreak
+    \vskip 40\p@
+  }}}
+
+\def\@makeschapterhead#1{%
+  {{\parindent \z@ \centering
+    \normalfont
+    \interlinepenalty\@M
+    \Huge \bfseries  #1\par\nobreak
+    \vskip 40\p@
+  }}}
+\makeatother
+
+\lstset{ %
+  language=Java,
+  basicstyle=\footnotesize,
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  stepnumber=1,
+  numbersep=5pt,
+  backgroundcolor=\color{white},
+  showspaces=false,
+  showstringspaces=false,
+  showtabs=false,
+  frame=single,
+  rulecolor=\color{black},
+  tabsize=2,
+  captionpos=b,
+  breaklines=true,
+  breakatwhitespace=false,
+  title=\lstname,
+  keywordstyle=\color{blue},
+  commentstyle=\color{dkgreen},
+  stringstyle=\color{mauve},
+  escapeinside={\%*}{*)},
+  morekeywords={*,...}
+}
+
+\geometry{a4paper,total={180mm,250mm},left=20mm,top=20mm, right=20mm}
+\thispagestyle{empty}
+
+\begin{document}
+
+%% ============================================================
+%% COVER PAGE 1 (Black text, Lavender background)
+%% ============================================================
+\newpage
+\begin{center}
+\thispagestyle{empty}
+\hspace{10cm}
+
+\LARGE{\textsc{\textbf{\textcolor{black}{Batch No:04}}}}\\[0.2cm]
+
+\LARGE{\textsc{\textbf{\textcolor{black}{HOSTEL HELP DESK}}}}\\[0.15cm]
+
+\vspace{0.2cm}
+
+\Large{\textit{\textcolor{black}{\\Community Service Project report submitted \\in partial fulfillment of the requirement
+for award of the degree of}}}\\[0.2cm]
+
+\Large{\textbf{\textcolor{black}{\\Bachelor of Technology\\in \\Artificial Intelligence and Machine Learning}}}
+
+\vspace{0.5cm}
+
+\Large{\textbf{\textcolor{black}{\\By}}}\\[0.5cm]
+
+\begin{table}[h]
+\centering
+\Large{\textcolor{black}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+KUMARAN K & (24UEAM0038) & (VTU27436)\\
+SANJAY S & (24UEAM0059) & (VTU27455)\\
+\end{tabular}}}
+\end{table}
+
+\vspace{0.3cm}
+
+\large{\textit{\textcolor{black}{Under the guidance of}}}\\
+\large{\textit{\textcolor{black}{DR ALEX DAVID, M.Tech., Ph.D.,\\
+HEAD OF THE DEPARTMENT}}}\\
+\vspace{1cm}\\
+ \centering
+    \includegraphics[width=0.7\linewidth]{WhatsApp Image 2026-04-27 at 7.42.07 PM.jpeg}
+\vspace{0.4cm}
+
+\includegraphics[scale=0.7]{}\\
+
+\vspace{1cm}
+
+\large{\textbf{\textcolor{black}{DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING}}}\\
+
+\vspace{0.3cm}
+
+\large{\textbf{\textcolor{black}{SCHOOL OF COMPUTING}}}\\
+
+\vspace{0.5cm}
+
+\Large{\textbf{\textcolor{black}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE \& TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act, 1956)}}}\\
+\Large{\textbf{\textcolor{black}{Accredited by NAAC with A++ Grade}}}\\
+
+\large{\textbf{\textcolor{black}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+
+\vspace{0.4cm}
+
+\large{\textbf{\textcolor{black}{\\April, 2026}}}\\
+
+\pagecolor{Lavender}\afterpage{\nopagecolor}
+\end{center}
+
+
+
+\onehalfspacing
+%% ============================================================
+%% COVER PAGE 2 (Blue text)
+%% ============================================================
+\newpage
+\begin{center}
+\thispagestyle{empty}
+\hspace{12cm}
+
+\LARGE{\textsc{\textbf{\textcolor{blue}{Batch No:04}}}}\\[0.2cm]
+
+\LARGE{\textsc{\textbf{\textcolor{blue}{HOSTEL HELP DESK}}}}\\[0.2cm]
+
+\vspace{0.2cm}
+
+\Large{\textit{\textcolor{blue}{\\Community Service Project report submitted \\in partial fulfillment of the
+requirement for award of the degree of}}}\\[0.3cm]
+
+\Large{\textbf{\textcolor{blue}{\\Bachelor of Technology\\in \\Artificial Intelligence and Machine Learning}}}
+
+\vspace{0.3cm}
+
+\Large{\textbf{\textcolor{blue}{\\By}}}\\[0.4cm]
+
+\begin{table}[h]
+\centering
+\Large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+KUMARAN.K & (24UEAM0038) & (VTU27436)\\
+SANJAY.S & (24UEAM0059) & (VTU27455)\\
+\end{tabular}}}
+\end{table}
+
+\vspace{0.5cm}
+
+\large{\textit{\textcolor{blue}{Under the guidance of}}}\\
+\large{\textit{\textcolor{blue}{DR ALEX DAVID, M.Tech., Ph.D.,\\
+HEAD OF THE DEPARTMENT}}}\\
+  
+    \centering
+    \includegraphics[width=0.7\linewidth]{WhatsApp Image 2026-04-27 at 7.42.07 PM.jpeg}
+\vspace{0.5cm}
+
+\includegraphics[scale=0.9]{}\\
+\begin{figure}
+    \centering
+  
+    \label{fig:placeholder}
+\end{figure}
+\vspace{0.3cm}
+
+\large{\textbf{\textcolor{blue}{DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING}}}\\
+
+\vspace{0.3cm}
+
+\large{\textbf{\textcolor{blue}{SCHOOL OF COMPUTING}}}\\
+
+\vspace{0.4cm}
+
+\Large{\textbf{\textcolor{blue}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE \& TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act, 1956)}}}\\
+\Large{\textbf{\textcolor{blue}{Accredited by NAAC with A++ Grade}}}\\
+
+\large{\textbf{\textcolor{blue}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+
+\vspace{0.4cm}
+
+\large{\textbf{\textcolor{blue}{\\April, 2026}}}\\
+\end{center}
+
+
+%---------------- CERTIFICATE ----------------%
+\chapter*{Certificate}
+It is certified that the work contained in the project report titled “HOSTEL HELP DESK” by K.KUMARAN(24UEAM0038) , S.SANJAY (24UEAM0059) has been carried out under my supervision and that this work has not been submitted elsewhere for a degree.\\
+
+\vspace{4CM}
+
+\begin{flushright}
+    Signature of Supervisor\\ Supervisor name\\
+Designation Artificial Intelligence and Machine Learning\\
+School of Computing \\Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology\\
+May, 2026
+
+\end{flushright} 
+\vspace{4cm}
+\begin{flushleft}   
+    Signature of Head of the Department	\\
+Dr. S. Alex David\\
+Professor & Head\\	
+Artificial Intelligence and Machine Learning\\			School of Computing School of Computing\\	Vel Tech Rangarajan Dr. Sagunthala R&D Institute\\ of Science & Technology \\				May, 2026\\
+
+\end{flushleft}
+\begin{flushright}
+Signature of the Dean\\
+Dr. S P. Chokkalingam\\
+Professor & Head\\
+Artificial Intelligence and Machine Learning			School of Computing School of Computing	Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology \\				
+May , 2026\\
+
+    
+\end{flushright}
+
+
+
+
+
+
+\newpage
+%---------------- DECLARATION ----------------%
+\chapter*{Declaration}
+We hereby declare that we have completed the mandatory community service project in the stipulated time period in (HOSTEL HELP DESK) under the guidance of our DR ALEX DAVID\\
+
+\vspace{4cm}
+\begin{flushright}
+    
+\end{flushright}Signature:  \\ \vspace{0.1cm} \\K.KUMARAN\\ \vspace{0.05cm}\\ Date:\hspace{0.5cm}/\hspace{0.5cm}/   \\  \vspace{2cm}\\
+Signature: \\ \vspace{0.1cm}  \\       S.SANJAY\\  \vspace{0.05cm}\\Date:\hspace{0.5cm}/\hspace{0.5cm}/ \vspace{2cm}    \\
+\newpage
+%----------------APPROVAL SHEET---------------%
+    \chapter*{APPROVAL SHEET}
+    This project report entitled by DIGITAL FOOTPRINT AND ONLINE SAFETY FOR SCHOOL STUDENTS
+K.KUMARAN(24UEAM0038) , S.SANJAY(24UEAM0059)  is approved for the degree of B.Tech in Computer Science & Engineering
+\vspace{2cm}
+\begin{flushleft}
+    Examiners
+\end{flushleft}
+\begin{flushright}
+    SUPERVISOR\\
+    \hspace{2cm}
+    supervisor\\
+    name,degree,designation\\
+\end{flushright}
+\begin{flushleft}
+    date:  \hspace{0.5cm} / \hspace{0.5cm}  / \\
+    Place:
+\end{flushleft}
+\newpage
+
+%---------------- ACKNOWLEDGEMENT ----------------%
+\chapter*{Acknowledgement}
+
+We express our deepest gratitude to our Honorable Founder Chancellor and President Col. Prof. Dr. R. RANGARAJAN B.E. (Electrical), B.E. (Mechanical), M.S (Automobile), D.Sc., and Foundress President Dr. R. SAGUNTHALA RANGARAJAN M.B.B.S. Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, for her blessings.\\
+
+We express our sincere thanks to our respected Chairperson and Managing Trustee Mrs. RAN- GARAJAN MAHALAKSHMI KISHORE,B.E., Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, for her blessings.\\
+
+We are very much grateful to our beloved Vice Chancellor Prof. Dr.RAJAT GUPTA, for provid- ing us with an environment to complete our project successfully.\\
+
+We record indebtedness to our Professor & Dean, School of Computing, Dr. S P. CHOKKALINGAM, M.Tech., Ph.D., & Associate Dean, Dr. V. DHILIP KUMAR,M.E.,Ph.D.,
+for immense care and encouragement towards us throughout the course of this project.\\
+
+We are thankful to our Professor & Head, Department of Artificial Intelligence and Machine Learning, Dr. S. ALEX DAVID, Ph.D., for providing immense support in all our endeavors.\\
+
+We also take this opportunity to express a deep sense of gratitude to our Internal Supervisor Supervisor name,degree.,(in capital letters) for his/her cordial support, valuable information and guidance, he/she helped us in completing this project through various stages.\\
+
+A special thanks to our Project Coordinators Dr B. PRABHU SHANKAR, Ph.D., for their valuable guidance and support throughout the course of the project.\\
+
+We thank our department faculty, supporting staff and friends for their help and guidance to com- plete this project.\\
+
+
+\begin{flushleft}
+    
+\end{flushleft} K KUMARAN(24UEAM0038)\\
+S SanjaY(24UEAM0059)||
+\newpage
+
+%---------------- TABLE OF CONTENTS ----------------%
+\tableofcontents
+\newpage
+
+%---------------- CHAPTER 1 ----------------%
+\chapter{Executive Summary}
+The “Hostel Help Desk” project is a Community Service Project aimed at addressing the common issues faced by hostel students through a simple and effective digital solution. Hostel life is an important part of a student’s academic journey, but many students regularly experience problems related to food quality, water supply, cleanliness, electricity, and maintenance. These issues often remain unresolved due to the absence of a proper communication channel between students and hostel authorities\\ \vspace{0.3cm} 
+
+The primary objective of this project is to design and implement a digital complaint management system that enables students to easily submit their grievances and helps hostel authorities to track and resolve them efficiently. The system is designed using simple and accessible tools such as Google Forms, Google Sheets, and Google Sites, ensuring ease of use and cost-effectiveness.\\ \vspace{0.3cm}
+
+A survey was conducted among hostel students to understand the major problems they face in their daily life. The survey revealed that a significant percentage of students are dissatisfied with food quality, while others face issues related to water supply, cleanliness, and maintenance delays. It was also observed that most students hesitate to report problems due to fear or lack of awareness about proper complaint mechanisms. This highlighted the need for a structured and transparent system.\\ \vspace{0.3cm}
+
+Based on the survey findings, the “Hostel Help Desk” system was developed. The system allows students to submit complaints online through a Google Form. The submitted data is automatically stored in Google Sheets, where it can be organized, analyzed, and monitored. Complaints are categorized into different sections such as Food, Water, Maintenance, and Others, making it easier for authorities to identify recurring issues and prioritize solutions.\\ \vspace{0.3cm}
+
+A simple website was also created using Google Sites to provide a centralized platform for accessing the complaint system. This improves accessibility and ensures that students can submit their complaints at any time without hesitation. The digital nature of the system reduces manual effort and ensures proper documentation of all complaints.\\ \vspace{0.3cm}
+
+The implementation of this project provides several benefits. It improves communication between students and hostel management, ensures transparency in handling complaints, and reduces delays in resolving issues. It also helps in maintaining proper records, which can be useful for future analysis and decision-making. Over time, this system can be expanded into a campus-wide grievance redressal platform.\\ \vspace{0.3cm}
+
+This project also has strong social relevance, as it directly contributes to improving the living conditions of students. A comfortable and hygienic hostel environment positively impacts students' health, well-being, and academic performance. By addressing everyday problems efficiently, the system promotes a better quality of life within the hostel.\\ \vspace{0.3cm}
+During the development of this project, valuable skills were gained in areas such as data collection, survey analysis, digital tool usage, and basic web development. The project also helped in understanding the importance of technology in solving real-world problems and highlighted the role of social responsibility in engineering.\\ \vspace{0.3cm}
+
+In conclusion, the “Hostel Help Desk” project demonstrates how a simple digital solution can effectively solve common problems in hostel environments. It provides a scalable and practical approach to complaint management and serves as a foundation for future improvements in campus infrastructure and student support systems.
+\\
+%---------------- CHAPTER 2 ----------------%
+\chapter{Overview of the Community}\\
+Introduction :\vspace{0.3cm}
+
+The community considered in this project mainly consists of hostel students and hostel management staff; this community plays a vital role in the overall functioning of the academic environment. Students living in hostels depend on the facilities provided by the institution for their daily needs; therefore, understanding their living conditions is essential for improving their quality of life.\
+\vspace{0.5cm}
+
+The hostel community is a unique social environment where students from different regions, cultures, and backgrounds live together; this diversity creates both opportunities and challenges in maintaining harmony and satisfaction within the hostel.\
+\vspace{0.5cm}
+
+Nature of the Community :\vspace{0.3cm}
+
+The hostel community is a closed and shared living environment; students interact with each other regularly and share common resources such as rooms, dining areas, water facilities, and sanitation systems.\
+\vspace{0.5cm}
+
+Since all students depend on the same facilities, any issue in the system affects multiple individuals at the same time; this makes it important to maintain proper management and quick response mechanisms.\
+\vspace{0.5cm}
+
+Demographic Characteristics :\vspace{0.3cm}
+
+The hostel consists of students from different academic years and departments; they may belong to various cultural and economic backgrounds.\
+\vspace{0.5cm}
+
+This diversity influences their expectations and experiences; however, basic needs such as food, water, and cleanliness remain common for all students.\
+\vspace{0.5cm}
+
+Daily Life in Hostel :\vspace{0.3cm}
+
+Students living in hostels follow a structured routine; their daily activities include attending classes, studying, eating in the mess, and resting in their rooms.\
+\vspace{0.5cm}
+
+The quality of hostel facilities directly affects their daily routine; any disruption in services such as food or water creates inconvenience and stress.\
+\vspace{0.5cm}
+
+Dependence on Hostel Facilities :\vspace{0.3cm}
+
+Hostel students are highly dependent on the services provided; they rely on the hostel for basic needs such as accommodation, food, water, and maintenance.\
+\vspace{0.5cm}
+
+Any failure in these services impacts their comfort and well-being; therefore, proper management is essential.\
+\vspace{0.5cm}
+
+Social Interaction Among Students :\vspace{0.3cm}
+
+The hostel environment promotes interaction among students; they share experiences, support each other, and build relationships.\
+\vspace{0.5cm}
+
+However, common problems such as poor facilities can create dissatisfaction; this may lead to conflicts or reduced morale within the community.\
+\vspace{0.5cm}
+
+Role of Hostel Management :\vspace{0.3cm}
+
+Hostel management is responsible for maintaining facilities and ensuring a comfortable living environment; they handle food services, maintenance, and overall administration.\
+\vspace{0.5cm}
+
+Effective management requires proper communication with students; without feedback, it becomes difficult to identify and solve problems.\
+\vspace{0.5cm}
+
+Existing Communication System :\vspace{0.3cm}
+
+In many hostels, communication between students and authorities is informal; complaints are reported verbally or through indirect methods.\
+\vspace{0.5cm}
+
+This system lacks structure and reliability; many issues remain unrecorded and unresolved.\
+\vspace{0.5cm}
+
+Common Issues in the Community :\vspace{0.3cm}
+
+Students face several common problems such as food quality issues, water shortages, cleanliness concerns, and maintenance delays; these issues affect their daily life significantly.\
+\vspace{0.5cm}
+
+The lack of a proper reporting system increases the severity of these problems; students often feel that their concerns are not addressed.\
+\vspace{0.5cm}
+
+Food-Related Challenges :\vspace{0.3cm}
+
+Food quality is a major concern in hostel communities; students expect hygienic and nutritious meals, but often face dissatisfaction.\
+\vspace{0.5cm}
+
+Poor food quality affects both health and satisfaction; it can also reduce students’ energy levels and focus.\
+\vspace{0.5cm}
+
+Water and Sanitation Issues :\vspace{0.3cm}
+
+Water supply is essential for daily activities; irregular supply or poor quality water creates inconvenience.\
+\vspace{0.5cm}
+
+Sanitation problems such as unclean bathrooms and waste disposal issues affect hygiene; this can lead to health risks within the community.\
+\vspace{0.5cm}
+
+Maintenance and Infrastructure :\vspace{0.3cm}
+
+Hostel infrastructure requires regular maintenance; issues such as electrical faults, plumbing problems, and damaged furniture are common.\
+\vspace{0.5cm}
+
+Delayed maintenance creates discomfort and safety risks; timely action is necessary to maintain a safe environment.\
+\vspace{0.5cm}
+
+Psychological Aspects of the Community :\vspace{0.3cm}
+
+Students may hesitate to report issues due to fear or lack of confidence; this psychological barrier reduces participation in problem reporting.\
+\vspace{0.5cm}
+
+A supportive environment encourages students to express their concerns; this improves overall communication.\
+\vspace{0.5cm}
+
+Impact on Health :\vspace{0.3cm}
+
+Poor hostel conditions directly affect physical health; issues like unhygienic food and unclean surroundings can cause illness.\
+\vspace{0.5cm}
+
+Mental health is also affected; stress and dissatisfaction reduce overall well-being.\
+\vspace{0.5cm}
+
+Impact on Academic Life :\vspace{0.3cm}
+
+A comfortable environment is necessary for academic success; hostel problems can disturb concentration and productivity.\
+\vspace{0.5cm}
+
+Students facing continuous issues may struggle to focus on studies; this affects their performance.\
+\vspace{0.5cm}
+
+Need for Improvement :\vspace{0.3cm}
+
+The community requires a structured system to address its problems; proper communication and management are essential.\
+\vspace{0.5cm}
+
+Digital solutions can help in improving efficiency; they provide a reliable platform for reporting and tracking issues.\
+\vspace{0.5cm}
+
+Role of Technology in Community Development :\vspace{0.3cm}
+
+Technology plays a major role in solving community problems; digital platforms improve communication and transparency.\
+\vspace{0.5cm}
+
+Using simple tools, effective solutions can be developed; this enhances the quality of life in the hostel.\
+\vspace{0.5cm}
+
+Community Participation :\vspace{0.3cm}
+
+Active participation from students is important for success; they need to report issues honestly and regularly.\
+\vspace{0.5cm}
+
+Management must respond promptly; cooperation between both sides leads to better outcomes.\
+\vspace{0.5cm}
+
+Conclusion :\vspace{0.3cm}
+
+The hostel community is an important part of the academic environment; it requires proper management and communication to function effectively.\
+\vspace{0.5cm}
+
+Understanding the needs and problems of the community helps in developing suitable solutions; the “Hostel Help Desk” project is a step towards improving the overall hostel experience.\
+\vspace{0.5cm}
+%---------------- CHAPTER 3 ----------------%
+\chapter{Activity Log and Outcome}\\
+\section{Certificate from Community Office}
+\usepackage{graphicx}
+
+\includegraphics[width=10cm]{WhatsApp Image 2026-02-28 at 8.52.42 AM}\\
+\newpage
+
+\section{Project Activity Log}\\
+    \centering
+    \includegraphics[width=1\linewidth]{WhatsApp Image 2026-04-27 at 11.17.13 PM.jpeg}
+\newpage
+\section{Project Outcome}\\ \vspace{1cm}
+The “Hostel Help Desk” project successfully achieved its objective of creating a simple and effective digital complaint management system for hostel students. The project outcome clearly shows how technology can be used to solve real-life problems in a practical and efficient way.\\ \vspace{0.3cm}
+
+One of the major outcomes of this project is the development of a structured platform where students can easily submit their complaints. Earlier, students faced difficulties in reporting issues due to the lack of a proper system. With the introduction of the digital help desk, students now have a convenient and accessible way to communicate their problems without hesitation.\\ \vspace{0.3cm}
+
+The project also resulted in improved organization and management of complaints. All submitted complaints are automatically stored in a centralized database using Google Sheets. This ensures proper documentation and prevents issues from being ignored or forgotten. The categorization of complaints into areas such as food, water, maintenance, and others helps in better understanding and handling of problems.\\ \vspace{0.3cm}
+
+Another important outcome is the improvement in communication between students and hostel authorities. The system acts as a bridge that connects both sides in a structured manner. It reduces misunderstandings and ensures that complaints are clearly recorded and addressed. This leads to a more transparent and accountable process.\\ \vspace{0.3cm}
+
+The analysis of survey data provided valuable insights into the common problems faced by students. It was observed that food quality and water supply were major concerns among the hostel community. By identifying these issues, the project helps authorities focus on the most critical areas and take necessary actions to improve conditions.\\ \vspace{0.3cm}
+
+The project also contributed to enhancing the overall hostel environment. By providing a system for timely reporting and resolution of issues, it helps in maintaining cleanliness, improving facilities, and ensuring better living conditions. This has a positive impact on students’ health, comfort, and academic performance.\\ \vspace{0.3cm}
+
+From a technical perspective, the project outcome includes the successful use of digital tools such as Google Forms, Google Sheets, and Google Sites. These tools were effectively integrated to create a functional system. This demonstrates that even simple technologies can be used to develop meaningful solutions.\\ \vspace{0.3cm}
+
+The project also helped in developing important skills such as data collection, data analysis, problem-solving, and basic web development. It provided practical exposure to real-world problem-solving and highlighted the importance of applying theoretical knowledge in real-life situations\\ \vspace{0.3cm}.
+
+Another key outcome is the social impact of the project. It promotes awareness among students about the importance of reporting issues and using digital platforms responsibly. It also encourages active participation from the community in improving their living environment.\\ \vspace{0.3cm}
+
+The system is scalable and can be expanded in the future to include additional features such as real-time tracking, mobile application support, and automated notifications. It can also be implemented in other areas such as academic departments, libraries, and campus facilities.\\ \vspace{0.3cm}
+
+In conclusion, the “Hostel Help Desk” project successfully delivers a practical, user-friendly, and scalable solution for hostel complaint management. It improves communication, ensures accountability, and enhances the overall quality of hostel life. The project stands as an example of how simple digital innovations can create a meaningful impact in society.\\ \vspace{0.3cm}
+
+%---------------- CHAPTER 4 ----------------%
+\chapter{Background Survey Analysis for Problem Statement}
+
+\section{Background Study}\\ \vspace{2cm}
+The concept of hostel living is an essential part of student life, especially in higher education institutions where students come from different regions to pursue their studies. Hostels provide accommodation and basic facilities, creating a shared living environment where students spend a significant portion of their time. A well-maintained hostel contributes to a student’s comfort, health, and academic performance. However, managing hostel facilities effectively has always been a challenging task for institutions.\\ \vspace{0.3cm}
+
+Traditionally, hostel management systems have been manual and unstructured. Students usually report their problems either verbally to wardens or through informal methods such as handwritten complaints. In many cases, these complaints are not recorded properly, leading to delays or complete neglect. This lack of a structured system results in poor communication between students and hostel authorities.\\ \vspace{0.3cm}
+
+One of the major challenges in hostel environments is the absence of a proper complaint tracking mechanism. Even when complaints are reported, there is no guarantee that they will be resolved on time. Without proper documentation, it becomes difficult to track the status of complaints or identify recurring issues. This leads to frustration among students and reduces their trust in the management system.\\ \vspace{0.3cm}
+
+In recent years, the use of digital technology has increased significantly in various sectors, including education. Educational institutions have started adopting digital solutions for academic management, attendance tracking, and communication. However, hostel management systems often remain outdated and lack digital integration. This creates an opportunity to introduce simple technological solutions to improve hostel operations.\\ \vspace{0.3cm}
+
+The idea of a digital complaint management system is not entirely new. Many organizations use such systems to handle customer complaints and service requests. These systems help in organizing complaints, assigning responsibilities, and ensuring timely resolution. Applying a similar concept in hostel environments can significantly improve the efficiency of complaint handling.\\ \vspace{0.3cm}
+
+The “Hostel Help Desk” project is based on this concept of digital transformation. It focuses on using simple and accessible tools to create an effective complaint management system. Instead of relying on complex software, the project uses widely available platforms such as Google Forms, Google Sheets, and Google Sites. These tools provide a cost-effective and easy-to-implement solution.\\ \vspace{0.3cm}
+
+A key aspect of the background study involves understanding the common problems faced by hostel students. Several studies and surveys indicate that food quality is one of the most frequent concerns. Students often complain about poor hygiene, lack of variety, and inconsistent taste. Since food is a basic necessity, issues in this area directly affect students’ health and satisfaction.\\ \vspace{0.3cm}
+
+Water supply is another critical issue in many hostels. Problems such as irregular supply, low pressure, and poor quality water can disrupt daily routines. Clean and adequate water is essential for drinking, cooking, and sanitation, making it a high-priority concern.\\ \vspace{0.3cm}
+
+Cleanliness and hygiene are also major factors that influence the quality of hostel life. Poor maintenance of rooms, bathrooms, and common areas can lead to health problems and discomfort. Regular cleaning and proper waste management are necessary to maintain a healthy environment.\\ \vspace{0.3cm}
+
+Maintenance issues such as electrical faults, plumbing problems, and damaged infrastructure are common in hostels. These issues require timely attention, as delays can cause inconvenience and even safety risks. However, in the absence of a proper system, such problems are often reported late or resolved slowly.\\ \vspace{0.3cm}
+
+Another important factor highlighted in the background study is the psychological barrier faced by students in reporting complaints. Many students hesitate to approach authorities due to fear of negative consequences or lack of confidence. Some students feel that their complaints will not be taken seriously, leading to a lack of participation in the complaint process.\\ \vspace{0.3cm}
+
+Digital platforms help in overcoming these barriers by providing a sense of anonymity and ease of use. Students can submit complaints without direct interaction, which encourages more participation. This leads to better identification of problems and improved decision-making.\\ \vspace{0.3cm}
+
+The use of data in managing complaints is another important aspect. When complaints are collected and stored digitally, they can be analyzed to identify patterns and trends. For example, if multiple complaints are related to food quality, it indicates a need for improvement in that area. Data-driven insights help management take targeted actions rather than relying on assumptions.\\ \vspace{0.3cm}
+
+The background study also highlights the importance of transparency and accountability. A structured system ensures that all complaints are recorded and can be tracked. This reduces the chances of issues being ignored and increases trust among students. Transparency in the process encourages both students and authorities to actively participate in improving hostel conditions.\\ \vspace{0.3cm}
+
+Another relevant aspect is the role of technology in community development. The “Hostel Help Desk” project is not just a technical solution but also a community-focused initiative. It aims to improve the living conditions of students and promote a culture of open communication and problem-solving.\\ \vspace{0.3cm}
+
+The project also aligns with the concept of smart campuses, where digital solutions are used to enhance the overall experience of students. By integrating simple technologies into hostel management, institutions can move towards more efficient and responsive systems.\\ \vspace{0.3cm}
+
+The background study further emphasizes the importance of scalability. A system designed for hostel complaint management can be extended to other areas such as academic issues, infrastructure problems, and administrative services. This makes the solution more versatile and valuable in the long term.\\ \vspace{0.3cm}
+
+In addition, the project highlights the importance of user-friendly design. The success of any system depends on its ease of use. By using familiar tools like Google Forms and simple website interfaces, the system ensures that students can easily adapt to it without requiring technical training.\\ \vspace{0.3cm}
+
+The study also considers the limitations of existing systems. Many institutions may not have the resources to implement complex software solutions. Therefore, a low-cost and easy-to-maintain system is more practical and effective. The “Hostel Help Desk” project addresses this need by providing a simple yet efficient solution.\\ \vspace{0.3cm}
+
+Another important observation is the role of feedback in improving services. Continuous feedback from students helps in identifying new problems and improving existing solutions. A digital system makes it easier to collect and analyze feedback regularly.\\ \vspace{0.3cm}
+
+The background study concludes that there is a clear need for a structured and digital complaint management system in hostels. The absence of such a system leads to inefficiency, dissatisfaction, and poor living conditions. By introducing a simple digital solution, these challenges can be effectively addressed.\\ \vspace{0.3cm}
+
+The “Hostel Help Desk” project builds upon this understanding and provides a practical implementation of the concept. It demonstrates how basic technology can be used to create meaningful impact and improve the quality of life in hostel communities.\\ \vspace{0.3cm}
+
+\newpage
+\section{Survey Analysis with Report}\vspace{0.3cm}
+Introduction\vspace{0.3cm}
+
+As part of the “Hostel Help Desk” project, a survey was conducted to understand the real problems faced by hostel students. The purpose of this survey was to collect accurate data directly from the students and identify the major issues affecting their daily life in the hostel. The collected data helps in designing an effective solution based on real needs rather than assumptions.\
+\vspace{0.3cm}
+
+The survey was carried out using Google Forms, which made it easy to collect responses from multiple students in a structured format. The questionnaire included questions related to food quality, water supply, cleanliness, maintenance services, and overall satisfaction with hostel facilities.\
+\vspace{0.3cm}
+
+Survey Methodology\vspace{0.3cm}
+
+The survey was conducted among hostel students from different years and departments to ensure diversity in responses. Students were requested to provide honest feedback based on their personal experiences.\
+\vspace{0.3cm}
+
+Key details of the survey:\
+\vspace{0.3cm}
+
+Method used: Online survey using Google Forms\
+\vspace{0.3cm}
+
+Target group: Hostel students\
+\vspace{0.3cm}
+
+Type of questions: Multiple choice and short answers\
+\vspace{0.3cm}
+
+Focus areas: Food, water, cleanliness, maintenance, and other issues\
+\vspace{0.3cm}
+
+The use of an online platform helped in collecting responses quickly and ensured that the data was automatically stored for analysis.\
+\vspace{0.3cm}
+
+Survey Questions Overview\vspace{0.3cm}
+
+The survey included questions such as:\
+\vspace{0.3cm}
+
+Are you satisfied with the food quality in the hostel?\
+\vspace{0.3cm}
+
+Do you face any issues with water supply?\
+\vspace{0.3cm}
+
+How do you rate the cleanliness of the hostel?\
+\vspace{0.3cm}
+
+Have you experienced delays in maintenance services?\
+\vspace{0.3cm}
+
+Is there a proper system to report complaints?\
+\vspace{0.3cm}
+
+Would you prefer a digital complaint system?\
+\vspace{0.3cm}
+
+These questions were designed to identify both the problems and the expectations of the students.\
+\vspace{0.3cm}
+
+Data Analysis\vspace{0.3cm}
+
+The collected responses were analyzed and categorized into different problem areas. The results are as follows:\
+\vspace{0.3cm}
+
+Food Quality Issues – 32.5%\
+\vspace{0.3cm}
+
+A significant percentage of students reported dissatisfaction with food quality. The main concerns included poor taste, lack of hygiene, and limited variety. This indicates that food services require immediate attention and improvement.\
+\vspace{0.3cm}
+
+Water Supply Problems – 22.5%\
+\vspace{0.3cm}
+
+Many students faced issues related to water availability and quality. Irregular supply and low pressure were common complaints. Since water is essential for daily activities, this is a critical issue that needs to be addressed.\
+\vspace{0.3cm}
+
+Cleanliness Issues – 17.5%\
+\vspace{0.3cm}
+
+Students reported poor maintenance of rooms, bathrooms, and common areas. Lack of regular cleaning affects hygiene and creates an unhealthy environment.\
+\vspace{0.3cm}
+
+Maintenance Delays – 17.5%\
+\vspace{0.3cm}
+
+A considerable number of students experienced delays in resolving maintenance issues such as electrical faults and plumbing problems. This reflects inefficiency in the current system.\
+\vspace{0.3cm}
+
+Other Issues – 10%\
+\vspace{0.3cm}
+
+Some students reported additional problems such as Wi-Fi issues, security concerns, and noise disturbances.\
+\vspace{0.3cm}
+
+Key Findings\vspace{0.3cm}
+
+The survey analysis revealed several important insights:\
+\vspace{0.3cm}
+
+A large number of students are not fully satisfied with hostel facilities\
+\vspace{0.3cm}
+
+Food quality is the most common issue among students\
+\vspace{0.3cm}
+
+Water supply and cleanliness are also major concerns\
+\vspace{0.3cm}
+
+Maintenance services are slow and need improvement\
+\vspace{0.3cm}
+
+There is no proper system to track and manage complaints\
+\vspace{0.3cm}
+
+Students are willing to use a digital platform for reporting issues\
+\vspace{0.3cm}
+
+Problem Identification\vspace{0.3cm}
+
+Based on the survey, the following key problems were identified:\
+\vspace{0.3cm}
+
+Lack of a proper complaint reporting system\
+\vspace{0.3cm}
+
+Poor communication between students and hostel authorities\
+\vspace{0.3cm}
+
+Delay in resolving issues\
+\vspace{0.3cm}
+
+No proper record or tracking of complaints\
+\vspace{0.3cm}
+
+Fear or hesitation among students to report problems\
+\vspace{0.3cm}
+
+Need for the Proposed Solution\vspace{0.3cm}
+
+The survey results strongly support the need for a digital solution like the “Hostel Help Desk”. A structured system can solve many of the identified problems by:\
+\vspace{0.3cm}
+
+Providing an easy way to submit complaints\
+\vspace{0.3cm}
+
+Ensuring proper documentation of issues\
+\vspace{0.3cm}
+
+Improving communication between students and authorities\
+\vspace{0.3cm}
+
+Helping in faster resolution of problems\
+\vspace{0.3cm}
+
+Allowing analysis of recurring issues\
+\vspace{0.3cm}
+
+Impact of the Survey\vspace{0.3cm}
+
+The survey played a crucial role in the project by:\
+\vspace{0.3cm}
+
+Providing real-time data from students\
+\vspace{0.3cm}
+
+Helping in understanding the actual problems\
+\vspace{0.3cm}
+
+Guiding the design of the system\
+\vspace{0.3cm}
+
+Supporting the need for a digital solution\
+\vspace{0.3cm}
+
+Creating awareness among students\
+\vspace{0.3cm}
+
+Limitations of the Survey\vspace{0.3cm}
+
+Although the survey was useful, it had some limitations:\
+\vspace{0.3cm}
+
+Limited number of participants\
+\vspace{0.3cm}
+
+Responses depend on student honesty\
+\vspace{0.3cm}
+
+Some students may not have participated\
+\vspace{0.3cm}
+
+Results may vary with a larger sample size\
+\vspace{0.3cm}
+
+Conclusion\vspace{0.3cm}
+
+The survey analysis confirms that hostel students face multiple challenges related to basic facilities. The absence of a proper complaint system is a major reason for the persistence of these problems. The results clearly indicate the need for a structured and digital solution.\
+\vspace{0.3cm}
+
+The “Hostel Help Desk” system is designed based on these findings and aims to address the identified issues effectively. By implementing this system, hostel management can improve service quality, ensure transparency, and enhance student satisfaction.\
+\vspace{0.3cm}
+\newpage
+\section{Geotagged Photos and Details}\\
+\centering
+    \includegraphics[width=1\linewidth]{}
+
+    \centering
+    \includegraphics[width=0.85\linewidth]{WhatsApp Image 2026-04-27 at 9.53.48 PM (1).jpeg}\\
+    \caption{4.3.1.taking permission from the hostel dean}
+    \label{fig:placeholder}\\
+\newpage
+\centering
+    \includegraphics[width=1\linewidth]{}
+
+        \centering
+        \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.40 PM.jpeg}\\
+        \caption{4.3.2. entering the prince hostel for survey}
+        \label{fig:placeholder}\\
+        \centering
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.40 PM (1).jpeg}
+    \caption{4.3.3. analysing the surrounding area}
+    \label{4.3.3. analysing the surrounding area}
+\end{figure}\\
+\newpage
+       \centering
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+            \centering
+            \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.41 PM.jpeg}
+            \caption{4.3.4.collecting the information from the cctv camera}
+            \label{fig:placeholder}
+        \end{figure}\\
+              \centering
+    \includegraphics[width=1\linewidth]{}
+                    \centering
+                    \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.43 PM.jpeg}\\
+                    \caption{4.3.5.checking the cleaness of the hostel mess}
+                    \label{fig:placeholder}
+\newpage
+         \centering
+    \includegraphics[width=1\linewidth]{}
+                                    \centering
+                                    \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.42 PM.jpeg}\\
+                                    \caption{4.3.6.the uncleanless watertank}
+                                    \label{fig:placeholder}\\
+                                          \centering
+    \includegraphics[width=1\linewidth]{}
+                                        \centering
+                                        \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.43 PM (1).jpeg}\\
+                                        \caption{4.3.7.the plate washing area}\\
+\newpage                       
+         \centering
+    \includegraphics[width=1\linewidth]{}
+                                            \centering
+                                            \includegraphics[width=0.3\linewidth]{WhatsApp Image 2026-04-27 at 9.53.44 PM (1).jpeg}\\
+                                            \caption{4.3.8. the cloth dry area}\\
+   \centering
+    \includegraphics[width=1\linewidth]{}
+                                        \centering
+                                        \includegraphics[width=0.4\linewidth]{WhatsApp Image 2026-04-27 at 9.53.47 PM.jpeg}\\
+                                        \caption{4.3.9.student after complain with the sites}//
+\newpage  
+                    \centering
+    \includegraphics[width=1\linewidth]{}                    
+                                                                            \centering
+                                                                            \includegraphics[width=0.8\linewidth]{WhatsApp Image 2026-04-27 at 9.53.45 PM.jpeg}\\
+                                                                            
+                                                                            \caption{4.3.10.student giving positive reviews after using the portal}
+                                                                            \label{fig:placeholder}
+                                                    
+                                                                                                                                                
+                                                                                
+                                                                        
+                                    
+                             
+                                                                
+        
+\newpage
+\section{Society Relevant Problem Identification}
+Introduction :\\ \vspace{0.3}
+The identification of society-relevant problems is a crucial step in any Community Service Project; it helps in understanding real-world challenges faced by a specific group of people. In this project, the focus is on hostel students who form an important part of the academic community; their daily life depends on the availability and quality of basic facilities provided within the hostel environment.\
+\vspace{0.3cm}
+Hostel students often face multiple issues related to food, water, cleanliness, and maintenance; however, these problems are not always properly reported or addressed due to the absence of a structured system. This leads to dissatisfaction, discomfort, and a decline in overall living standards.\
+\vspace{0.3cm}
+
+Understanding the Community Context :\\ \vspace{0.3}
+The hostel environment is a shared living space where students from different backgrounds reside together; they depend on common facilities for their daily needs such as food, water, sanitation, and electricity. Any disruption in these services directly affects a large number of students at the same time.\
+\vspace{0.3cm}
+The community is diverse in nature; students come from different regions, cultures, and economic backgrounds, yet they face similar challenges in hostel life. This makes it important to identify problems that are common and impactful across the entire community.\
+\vspace{0.3cm}
+
+Lack of Structured Complaint System :\\ \vspace{0.3}
+One of the major problems identified is the absence of a proper complaint management system; students do not have a formal platform to report their issues. Complaints are usually communicated verbally or informally, which leads to miscommunication and lack of proper documentation.\
+\vspace{0.3cm}
+Without a structured system, it becomes difficult to track complaints and ensure that they are resolved on time; this results in repeated issues and increased frustration among students.\
+\vspace{0.3cm}
+
+Communication Gap Between Students and Authorities :\\ \vspace{0.3}
+A significant problem in hostel management is the communication gap between students and authorities; students often hesitate to approach wardens or management due to fear or lack of confidence. This creates a barrier in expressing their concerns openly.\
+\vspace{0.3cm}
+On the other hand, hostel authorities may not be fully aware of all the issues faced by students; this lack of communication leads to delays in problem identification and resolution.\
+\vspace{0.3cm}
+
+Food Quality Issues :\\ \vspace{0.3}
+Food quality is one of the most critical concerns among hostel students; many students report dissatisfaction with the taste, hygiene, and nutritional value of the food provided. Since food is a basic necessity, any compromise in quality directly affects students’ health and well-being.\
+\vspace{0.3cm}
+Poor food quality can lead to health problems such as infections and fatigue; it also affects students’ concentration and academic performance.\
+\vspace{0.3cm}
+
+Water Supply Problems :\\ \vspace{0.3}
+Water is essential for daily activities such as drinking, cooking, and sanitation; however, many hostels face issues related to irregular water supply and poor water quality.\
+\vspace{0.3cm}
+Students often experience inconvenience due to water shortages or low pressure; in some cases, unsafe water quality can lead to serious health concerns.\
+\vspace{0.3cm}
+
+Cleanliness and Hygiene Issues :\\ \vspace{0.3}
+Maintaining cleanliness in hostels is a major challenge; improper waste management and irregular cleaning of rooms, bathrooms, and common areas create an unhealthy environment.\
+\vspace{0.3cm}
+Lack of hygiene can lead to the spread of diseases; it also affects the overall comfort and satisfaction of students living in the hostel.\
+\vspace{0.3cm}
+
+Delay in Maintenance Services :\\ \vspace{0.3}
+Maintenance issues such as electrical faults, plumbing problems, and damaged infrastructure are common in hostels; however, these issues are often not addressed promptly.\
+\vspace{0.3cm}
+Delayed maintenance not only causes inconvenience but can also create safety hazards; for example, faulty wiring or broken equipment can lead to accidents.\
+\vspace{0.3cm}
+
+Lack of Transparency and Accountability :\\ \vspace{0.3}
+Another important problem is the lack of transparency in handling complaints; students are often unaware of whether their complaints have been received or processed.\
+\vspace{0.3cm}
+This lack of accountability reduces trust in the system; students may feel that their concerns are being ignored, leading to reduced participation in reporting issues.\
+\vspace{0.3cm}
+
+Psychological Barriers in Reporting Issues :\\ \vspace{0.3}
+Many students hesitate to report problems due to fear of negative consequences; they may worry about being judged or facing negative responses from authorities.\
+\vspace{0.3cm}
+This psychological barrier prevents students from expressing their concerns openly; as a result, many issues remain hidden and unresolved.\
+\vspace{0.3cm}
+
+Impact on Student Health and Well-being :\\ \vspace{0.3}
+The problems identified have a direct impact on students’ health and well-being; poor food, unsafe water, and lack of cleanliness can lead to physical health issues.\
+\vspace{0.3cm}
+In addition to physical health, these issues also affect mental well-being; stress, discomfort, and dissatisfaction can reduce students’ overall quality of life.\
+\vspace{0.3cm}
+
+Impact on Academic Performance :\\ \vspace{0.3}
+A comfortable living environment is essential for academic success; however, the problems faced in hostels can negatively affect students’ concentration and productivity.\
+\vspace{0.3cm}
+Frequent disturbances and unresolved issues can lead to stress and distraction; this ultimately impacts students’ academic performance and growth.\
+\vspace{0.3cm}
+
+Need for a Digital Solution :\\ \vspace{0.3}
+The identified problems highlight the need for a structured and digital solution; a complaint management system can help in organizing and tracking issues effectively.\
+\vspace{0.3cm}
+A digital platform provides ease of use, accessibility, and transparency; it encourages students to report their problems without fear and ensures that issues are addressed systematically.\
+\vspace{0.3cm}
+
+Conclusion :\\ \vspace{0.3}
+The identification of society-relevant problems in the hostel community clearly shows that there are multiple challenges affecting students’ daily life; these problems are interconnected and require a systematic approach for resolution.\
+\vspace{0.3cm}
+The “Hostel Help Desk” project addresses these issues by providing a simple and effective digital solution; it improves communication, ensures accountability, and enhances the overall quality of hostel life.\
+\vspace{0.3cm}
+
+\newpage
+\section{Development of Problem Solution}\\ \vspace{0.3}
+Introduction :\\ \vspace{0.3}
+
+The development of problem solutions is a critical phase in the “Hostel Help Desk” project; it focuses on transforming the identified problems into a practical and effective system. Based on the survey analysis and community study, several issues such as lack of communication, poor complaint tracking, and delay in resolving problems were identified; therefore, a structured digital solution was required.\
+\vspace{0.3cm}
+
+The solution aims to provide a simple, accessible, and efficient platform for students to report their issues and for authorities to manage them effectively; it uses basic digital tools to ensure ease of implementation and usability.\
+\vspace{0.3cm}
+
+Design Approach :\\ \vspace{0.3}
+
+The design of the solution follows a user-friendly and minimal approach; the system is developed in such a way that even non-technical users can easily access and use it without difficulty.\
+\vspace{0.3cm}
+
+The main idea is to create a centralized complaint system where all issues are recorded and organized; this helps in avoiding confusion and ensures proper tracking of complaints.\
+\vspace{0.3cm}
+
+The design also focuses on simplicity;\\ \vspace{0.3} instead of complex software, easily available tools are used to build the system effectively.\
+\vspace{0.3cm}
+
+System Architecture :\\ \vspace{0.3}
+
+The system architecture of the “Hostel Help Desk” is based on three main components; input, storage, and interface.\
+\vspace{0.3cm}
+
+The input component collects complaints from students using a digital form; the storage component maintains all the data in an organized format, and the interface component provides access to the system.\
+\vspace{0.3cm}
+
+This simple architecture ensures smooth functioning of the system; it also makes the system easy to maintain and update.\
+\vspace{0.3cm}
+
+Development Using Google Forms :\\ \vspace{0.3}
+
+Google Forms is used as the primary tool for collecting complaints; it provides a simple and structured way for students to submit their issues.\
+\vspace{0.3cm}
+
+The form includes fields such as student name, room number, type of complaint, and description of the issue; this ensures that all necessary information is collected in a standardized format.\
+\vspace{0.3cm}
+
+Students can access the form anytime using a link;\\ \vspace{0.3} this makes the system highly flexible and convenient.\
+\vspace{0.3cm}
+
+Data Storage Using Google Sheets :\\ \vspace{0.3}
+
+All the responses submitted through Google Forms are automatically stored in Google Sheets; this acts as a centralized database for the system.\
+\vspace{0.3cm}
+
+The data is organized in rows and columns; this makes it easy to view, sort, and analyze complaints.\
+\vspace{0.3cm}
+
+The use of Google Sheets ensures that no complaint is lost; \\ \vspace{0.3}it also helps in maintaining a proper record of all issues.\
+\vspace{0.3cm}
+
+Complaint Categorization :\\ \vspace{0.3}
+
+To improve efficiency, complaints are categorized into different sections such as Food, Water, Maintenance, Electricity, and Others; this helps in identifying the nature of problems quickly.\
+\vspace{0.3cm}
+
+Categorization also allows authorities to prioritize issues based on urgency; for example, water and electricity issues can be addressed immediately.\
+\vspace{0.3cm}
+
+This structured approach improves the overall management of complaints.\\\ \vspace{0.3}
+\vspace{0.3cm}
+
+Development of Website Interface :
+
+A simple website is created using Google Sites; it acts as the main interface for accessing the complaint system.\
+\vspace{0.3cm}
+
+The website contains links to the complaint form and provides basic information about the system; it ensures that students can easily navigate and use the platform.\
+\vspace{0.3cm}
+
+The interface is designed to be clean and user-friendly;\\ \vspace{0.3} this improves the overall user experience.\
+\vspace{0.3cm}
+
+Workflow of the System :\\ \vspace{0.3}
+
+The workflow of the system is simple and efficient; students submit complaints through the form, and the data is automatically stored in the database.\
+\vspace{0.3cm}
+
+Authorities can access the data, review the complaints, and take necessary action; this ensures a smooth flow of information between students and management.\
+\vspace{0.3cm}
+
+The system reduces manual effort and speeds up the process of complaint handling.\
+\vspace{0.3cm}
+
+Testing and Validation :\\ \vspace{0.3}
+
+The system was tested using sample data to ensure proper functionality; different types of complaints were submitted to check whether the system works correctly.\
+\vspace{0.3cm}
+
+The testing process helped in identifying minor issues; necessary improvements were made to enhance performance and usability.\
+\vspace{0.3cm}
+
+Validation ensured that the system meets the requirements of users and functions as expected.\
+\vspace{0.3cm}
+
+Advantages of the Developed Solution :\\ \vspace{0.3}
+
+The developed system provides several advantages; it simplifies the process of complaint submission and management.\
+\vspace{0.3cm}
+
+It ensures proper documentation of all issues; \\ \vspace{0.3}this helps in tracking and resolving problems efficiently.\
+\vspace{0.3cm}
+
+The system improves communication between students and authorities; it also increases transparency and accountability.\
+\vspace{0.3cm}
+
+Limitations of the Solution :\\ \vspace{0.3}
+
+Despite its benefits, the system has some limitations; it depends on internet connectivity for access.\
+\vspace{0.3cm}
+
+The system does not provide real-time updates; manual intervention is required to resolve complaints.\
+\vspace{0.3cm}
+
+It also requires awareness and participation from students; without user involvement, the system may not be fully effective.\
+\vspace{0.3cm}
+
+Future Enhancements :\\ \vspace{0.3}
+
+The system can be improved further by adding advanced features; a mobile application can be developed for easier access.\
+\vspace{0.3cm}
+
+Real-time tracking of complaints can be introduced; this allows students to check the status of their issues.\
+\vspace{0.3cm}
+
+Notifications through SMS or email can also be added; this improves communication and keeps users informed.\
+\vspace{0.3cm}
+\section{Geo Tagged Photos}
+    \centering
+    \includegraphics[width=1\linewidth]{Screenshot 2026-04-27 224312.png}
+      \centering
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Screenshot 2026-04-27 225130.png}
+\end{figure}
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Screenshot 2026-04-27 225411.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+ \centering
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Screenshot 2026-04-27 225545.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+   \centering
+    \includegraphics[width=1\linewidth]{}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Screenshot 2026-04-27 225830.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+%---------------- CHAPTER 5 ----------------%
+\chapter{Recommendations and Conclusion}
+
+\section{Recommendations}\\ \vspace{0.3}
+Introduction:\ \vspace{0.3}
+
+The Hostel Help Desk project aims to improve communication between hostel students and hostel authorities by providing a simple digital complaint management system. Based on the survey results and practical observations made during the project, several recommendations have been identified to improve the effectiveness of the system and ensure long-term success.\ \vspace{0.3}
+
+Improving Student Awareness:\ \vspace{0.3}
+
+One of the main recommendations is to improve awareness among students about the availability of the Hostel Help Desk system. Many students may not use the system if they are not properly informed about its purpose and benefits. Awareness campaigns can be conducted through hostel notice boards, student meetings, and digital announcements. Posters explaining the complaint process can be displayed in common areas such as dining halls, corridors, and hostel entrances. Conducting short orientation sessions for new hostel students can also help them understand how to use the system effectively.\ \vspace{0.3}
+
+Providing Easy Access to the Complaint System:\ \vspace{0.3}
+
+The complaint system should be easily accessible to all students at any time. The Google Form link should be shared through WhatsApp groups, email, and hostel websites. A QR code linked to the complaint form can be placed on hostel walls so that students can quickly scan and submit complaints. Easy accessibility will encourage more students to report problems without hesitation. Ensuring that the form works smoothly on mobile devices is also essential because most students use smartphones.\ \vspace{0.3}
+
+Ensuring Quick Response from Authorities:\ \vspace{0.3}
+
+Another important recommendation is to ensure that hostel authorities respond quickly to complaints submitted by students. A delay in resolving complaints reduces student trust in the system. Authorities should check the complaint database regularly and assign responsible staff members to handle each issue. Setting response deadlines for different types of complaints can improve efficiency. For example, minor complaints can be resolved within one day, while major maintenance issues may require more time.\ \vspace{0.3}
+
+Categorizing Complaints Properly:\ \vspace{0.3}
+
+Proper categorization of complaints is necessary for effective management. The Hostel Help Desk system should include clear categories such as food, water supply, cleanliness, electricity, maintenance, and others. This will help authorities identify common issues and take preventive measures. It will also make it easier to analyze data and generate reports for future planning.\ \vspace{0.3}
+
+Maintaining Digital Records of Complaints:\ \vspace{0.3}
+
+Maintaining digital records of complaints is a key recommendation for improving hostel management. Storing complaint data in Google Sheets allows authorities to track complaint history and identify repeated issues. Digital records help maintain transparency and accountability. These records can also be used to generate monthly or yearly reports that show the number of complaints received and resolved.\ \vspace{0.3}
+
+Encouraging Honest Feedback from Students:\ \vspace{0.3}
+
+Students should be encouraged to provide honest feedback about hostel facilities. Some students hesitate to report issues because they fear negative consequences. To overcome this problem, the complaint system should allow anonymous submissions. Anonymous feedback will increase participation and help authorities understand real problems faced by students. Creating a supportive environment where students feel comfortable sharing their concerns is important for the success of the system.\ \vspace{0.3}
+
+Improving Communication Between Students and Management:\ \vspace{0.3}
+
+Effective communication between students and hostel management is essential for maintaining a healthy living environment. The Hostel Help Desk system should allow authorities to send updates about complaint status. Students should receive notifications when their complaint is received, under review, or resolved. This will build trust and improve satisfaction among students.\ \vspace{0.3}
+
+Regular Monitoring and Evaluation:\ \vspace{0.3}
+
+Regular monitoring of the system is necessary to ensure that it functions properly. Authorities should review complaint data weekly or monthly to identify patterns. Evaluation helps in understanding whether the system is achieving its objectives. If certain problems occur frequently, preventive actions can be taken to avoid future issues. Continuous monitoring also helps maintain system efficiency.\ \vspace{0.3}
+
+Training Staff Members:\ \vspace{0.3}
+
+Hostel staff members should be trained to use the digital complaint system effectively. Training sessions can be conducted to teach staff how to check complaints, update status, and maintain records. Proper training ensures that complaints are handled correctly and efficiently. It also reduces confusion and improves response time.\ \vspace{0.3}
+
+Expanding the System to Other Departments:\ \vspace{0.3}
+
+Another recommendation is to expand the Hostel Help Desk system to other areas of the campus. The same system can be used for academic departments, libraries, laboratories, and transportation services. Expanding the system will create a centralized grievance platform for the entire campus. This will improve overall campus management and student satisfaction.\ \vspace{0.3}
+
+Improving Internet Connectivity in Hostels:\ \vspace{0.3}
+
+Reliable internet connectivity is necessary for the success of digital systems. Poor internet access may prevent students from submitting complaints on time. Improving Wi-Fi coverage in hostel areas will ensure smooth functioning of the complaint system. It will also support other academic and communication activities.\ \vspace{0.3}
+
+Adding Priority Levels to Complaints:\ \vspace{0.3}
+
+Adding priority levels to complaints can improve response efficiency. Complaints related to health and safety should be given high priority, while minor issues can be handled later. Priority-based handling ensures that urgent problems are resolved quickly. This approach helps maintain safety and comfort for hostel students.\ \vspace{0.3}
+
+Providing Feedback Reports to Students:\ \vspace{0.3}
+
+Providing regular feedback reports to students about resolved complaints is recommended. Displaying summary reports on notice boards or websites increases transparency. Students will feel satisfied when they see that their complaints are being addressed. Public reports also encourage responsible behavior among hostel residents.\ \vspace{0.3}
+
+Improving User Interface of the Website:\ \vspace{0.3}
+
+The website used for the Hostel Help Desk should have a simple and user-friendly interface. Clear instructions should be provided on how to submit complaints. Attractive design and easy navigation will improve user experience. Regular updates to the website will ensure that it remains functional and secure.\ \vspace{0.3}
+
+Ensuring Data Security and Privacy:\ \vspace{0.3}
+
+Data security is an important factor in digital systems. The Hostel Help Desk should protect student information and maintain privacy. Access to complaint data should be limited to authorized staff members only. Secure login methods can be used to prevent unauthorized access. Protecting data will increase trust in the system.\ \vspace{0.3}
+
+Conclusion:\ \vspace{0.3}
+
+The recommendations provided above are based on the survey results, system testing, and practical observations made during the Hostel Help Desk project. Implementing these recommendations will improve communication between students and hostel authorities, reduce delays in resolving complaints, and enhance the overall hostel living environment. The Hostel Help Desk system demonstrates how simple digital tools can solve real-life problems and improve social responsibility among students.\ \vspace{0.3}
+\section{Conclusion}
+Conclusion:
+\ \vspace{0.3}
+The Hostel Help Desk project represents a meaningful step toward improving communication between hostel students and hostel authorities through the use of digital technology. Throughout the duration of this project, several real-life problems faced by hostel students were carefully studied, analyzed, and documented. These problems included issues related to food quality, water supply, cleanliness, electricity, internet connectivity, and maintenance services. By understanding these challenges, the project team was able to design a structured solution that ensures that student complaints are properly recorded and addressed without unnecessary delay. The successful development of this system demonstrates that technology can be effectively used to solve everyday problems faced in hostel environments.
+\ \vspace{0.3}
+One of the most significant outcomes of this project is the improvement in communication between students and hostel management. Traditionally, many hostel students hesitate to report problems directly to authorities due to fear, hesitation, or lack of proper communication channels. This hesitation often leads to unresolved problems that affect the daily lives of students. The Hostel Help Desk system removes these barriers by providing a digital platform where students can submit their complaints easily and securely. This digital method ensures that communication becomes more transparent, reliable, and accessible for all hostel residents.
+\ \vspace{0.3}
+The implementation of the Hostel Help Desk also highlights the importance of structured documentation in problem management. In earlier methods, complaints were often reported verbally or written in registers, which sometimes resulted in loss of information or delays in response. With the introduction of digital records through Google Forms and Google Sheets, every complaint is stored automatically with proper details such as date, category, and description. This structured documentation helps hostel authorities monitor complaint trends and take preventive actions to reduce repeated issues in the future.
+\ \vspace{0.3}
+Another important conclusion drawn from this project is the role of digital tools in increasing accountability among hostel staff members. When complaints are recorded digitally, authorities can assign responsibilities to specific staff members for each issue. This creates a sense of responsibility and ensures that tasks are completed within a specific time frame. As a result, delays in maintenance and service delivery can be minimized. The presence of digital tracking systems also helps supervisors monitor the progress of complaint resolution, ensuring that no issue remains unattended for long periods.
+\ \vspace{0.3}
+The survey conducted during the project provided valuable insights into the major problems faced by hostel students. The analysis revealed that food quality issues were reported by a large percentage of students, followed by water supply problems and cleanliness concerns. Maintenance delays and electricity issues were also identified as common challenges. These findings highlight the importance of continuous monitoring and timely maintenance of hostel facilities. By identifying these recurring problems, hostel authorities can take proactive measures to prevent similar issues from occurring repeatedly.
+\ \vspace{0.3}
+This project also emphasized the importance of creating a comfortable and healthy living environment for students. Hostel life plays a crucial role in the academic journey of students, as it directly affects their physical health, mental well-being, and academic performance. Poor living conditions, such as unhygienic food or lack of clean water, can negatively impact student productivity and concentration. By implementing the Hostel Help Desk system, authorities can quickly identify and resolve such problems, ensuring that students live in a safe and supportive environment that promotes learning and personal growth.
+\ \vspace{0.3}
+Another valuable outcome of this project is the development of technical skills among the project team members. The process of creating Google Forms, linking responses to Google Sheets, organizing complaint categories, and designing a simple website using Google Sites provided hands-on experience in digital system development. These skills are highly relevant in modern technological environments and will be useful in future academic and professional projects. The experience gained through this project also improved problem-solving abilities and encouraged innovative thinking.
+\ \vspace{0.3}
+The Hostel Help Desk project also contributed to the development of teamwork and collaboration skills. Working as a team allowed members to share ideas, divide responsibilities, and support each other in completing various tasks. Each stage of the project, including survey design, data collection, system development, and testing, required coordination among team members. Effective teamwork ensured that the project progressed smoothly and was completed within the specified timeline. This collaborative approach strengthened communication skills and improved overall efficiency.
+\ \vspace{0.3}
+Another important aspect highlighted by this project is the role of student participation in improving hostel facilities. When students actively report issues through the complaint system, authorities receive accurate information about the actual conditions in the hostel. This participation helps in identifying hidden problems that might otherwise remain unnoticed. Encouraging students to use the Hostel Help Desk regularly creates a culture of responsibility and awareness among hostel residents. It also promotes cooperation between students and management for maintaining cleanliness and discipline within the hostel premises.
+\ \vspace{0.3}
+The success of this project demonstrates that simple technological solutions can produce significant social benefits. The use of easily available tools such as Google Forms and Google Sheets shows that effective systems do not always require complex programming or expensive software. By using accessible technology, the Hostel Help Desk system can be implemented in various educational institutions without requiring large financial investments. This makes the system suitable for small hostels as well as large residential campuses.
+\ \vspace{0.3}
+The introduction of a centralized complaint system also helps in reducing confusion among hostel residents. When multiple methods are used to report problems, such as verbal complaints or handwritten notes, it becomes difficult to track the progress of each issue. A centralized digital platform ensures that all complaints are recorded in one location, making it easier to monitor their status. This organized approach simplifies management tasks and improves overall efficiency in hostel operations.
+\ \vspace{0.3}
+Another key conclusion of this project is the importance of transparency in hostel management. Transparency builds trust between students and authorities, as students can see that their complaints are being taken seriously. Providing regular updates about complaint status increases student confidence in the system. When students observe that their problems are resolved within a reasonable time, they are more likely to continue using the system and provide valuable feedback. This positive interaction strengthens the relationship between hostel residents and management staff.
+\\ \vspace{0.3}
+
+%---------------- REFERENCES ----------------%
+\chapter*{References}\\ \vspace{1}
+1.Google LLC. Google Forms: Online Form Creation and Data Collection Tool. Google Workspace Documentation, 2023.\\ \vspace{0.3}
+2.Google LLC. Google Sheets: Spreadsheet-Based Data Storage and Analysis Platform. Google Workspace Documentation, 2023\\ \vspace{0.3}.
+3.Google LLC. Google Sites: Website Creation and Publishing Platform. Google Workspace Documentation, 2023.\\ \vspace{0.3}
+4.Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology. Hostel Rules and Regulations Manual. Chennai, India, 2024.\\ \vspace{0.3}
+5.Kumar, K.; Sanjay, S. Digital Complaint Management System for Hostel Students Using Google Tools. Community Service Project Documentation, Vel Tech University, Chennai, 2026.\\ \vspace{0.3}
+6.Singh, A.; Verma, R. Digital Transformation in Hostel and Campus Management Systems. Journal of Educational Technology Systems, Vol. 12, Issue 2, pp. 45–52, 2021.\\ \vspace{0.3}
+7.Sharma, P.; Rao, M. Online Grievance Management Systems in Educational Institutions. International Journal of Computer Applications, Vol. 178, Issue 7, pp. 10–15, 2020.\\ \vspace{0.3}
+8.Microsoft Corporation. Introduction to Digital Record Management Systems. Microsoft Learning Resources, 2022.
+9.OpenAI Educational Resources. Basic Concepts of Digital Communication and Complaint Systems. Online Learning Material, 2024.\\ \vspace{0.3}
+10.Ministry of Education, Government of India. Student Welfare and Hostel Management Guidelines. Government Publication, 2021.\\ \vspace{0.3}
+11.Pressman, R. S. Software Engineering: A Practitioner’s Approach. McGraw-Hill Education, 2019.\\ \vspace{0.3}
+12.Sommerville, I. Software Engineering. Pearson Education, 2018.\\ \vspace{0.3}
+13.Laudon, K.; Laudon, J. Management Information Systems: Managing the Digital Firm. Pearson Education, 2020.\\ \vspace{0.3}
+14.TutorialsPoint. Google Forms and Google Sheets Integration Guide. Online Tutorial Resource, 2023.\\ \vspace{1}
+15.W3Schools. Introduction to Web Design Using Basic Website Tools. Online Learning Platform, 2023.
+
+\end{document}
